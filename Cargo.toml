@@ -2,8 +2,7 @@
 name = "no-cli"
 description = "Say no with some pzazz."
 authors = ["Hugo Saracino <hugo.saracino@gmail.com>"]
-version = "0.6.0"
-homepage = "https://github.com/Punie/no"
+version = "0.7.0"
 repository = "https://github.com/Punie/no"
 readme = "README.md"
 license = "MIT"
@@ -27,5 +26,6 @@ inherits = "release"
 lto = "thin"
 
 [dependencies]
-clap = { version = "4.5.38", features = ["derive"] }
-rand = "0.9.1"
+clap = { version = "4.6.10", features = ["derive"] }
+rand = "0.10.5"
+sys-locale = "0.3.2"
